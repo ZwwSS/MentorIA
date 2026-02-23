@@ -1,0 +1,49 @@
+name: mentoria
+description: "App de test de Hollan"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0 # Te recomiendo bajarlo a 3.0.0 para evitar conflictos, pero puedes dejar el tuyo
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fl_chart: ^0.66.2
+  url_launcher: ^6.3.0
+
+
+  # Iconos y UI
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10
+
+
+  # Utilidades
+  http: ^1.2.0
+
+  # Firebase
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  cloud_firestore: ^6.1.2
+
+  # 🚨 AQUÍ FALTABA ESTA LÍNEA 🚨
+  tflite_flutter: ^0.11.0
+  app_links: ^6.4.1
+  cloud_functions: ^6.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.1
+
+flutter:
+  uses-material-design: true
+
+  # Assets (Esto lo tienes perfecto ✅)
+  assets:
+    - assets/delfin.svg
+    - assets/modelo_vocacional.tflite
+

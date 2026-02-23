@@ -1,0 +1,40 @@
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="100" cy="175" rx="45" ry="8" fill="#000000" opacity="0.1" />
+
+    <path d="M 40 100 Q 40 65 60 50 Q 80 35 100 35 Q 120 35 140 45 Q 165 60 165 85 L 170 95 Q 175 100 170 105 L 165 115 Q 165 140 140 155 Q 115 165 100 165 Q 80 165 60 155 Q 40 140 40 115 Z" fill="#1CB0F6" />
+
+    <ellipse cx="105" cy="115" rx="38" ry="35" fill="#E7F8FF" opacity="0.9" />
+
+    <path d="M 95 50 Q 90 30 88 20 Q 92 35 98 48 Z" fill="#1CB0F6" />
+    <path d="M 92 45 Q 90 35 89 28 Z" stroke="#E7F8FF" stroke-width="2" opacity="0.5" fill="none" />
+
+    <ellipse cx="70" cy="130" rx="10" ry="22" fill="#1CB0F6" transform="rotate(-35 70 130)" />
+    <ellipse cx="70" cy="130" rx="5" ry="12" fill="#E7F8FF" opacity="0.5" transform="rotate(-35 70 130)" />
+
+    <ellipse cx="130" cy="130" rx="10" ry="22" fill="#1CB0F6" transform="rotate(35 130 130)" />
+    <ellipse cx="130" cy="130" rx="5" ry="12" fill="#E7F8FF" opacity="0.5" transform="rotate(35 130 130)" />
+
+    <g transform="rotate(0, 35, 100)">
+        <path d="M 40 95 Q 25 85 15 75 Q 10 70 8 65 Q 12 70 20 75 Q 15 85 12 95 Q 15 100 20 105 Q 15 115 12 125 Q 20 115 25 110 Q 40 105 40 100 Z" fill="#1CB0F6" />
+        <path d="M 35 98 Q 25 90 18 82 Q 22 88 28 94 Z" fill="#E7F8FF" opacity="0.5" />
+    </g>
+
+    <ellipse cx="160" cy="97" rx="22" ry="15" fill="#1CB0F6" />
+    <ellipse cx="162" cy="100" rx="14" ry="10" fill="#E7F8FF" opacity="0.7" />
+
+    <ellipse cx="120" cy="80" rx="16" ry="18" fill="white" />
+    <ellipse cx="148" cy="80" rx="16" ry="18" fill="white" />
+
+    <circle cx="122" cy="83" r="8" fill="#2D3748" />
+    <circle cx="150" cy="83" r="8" fill="#2D3748" />
+
+    <circle cx="124" cy="80" r="4" fill="white" />
+    <circle cx="152" cy="80" r="4" fill="white" />
+
+    <path d="M 155 108 Q 163 112 171 108" stroke="#2D3748" stroke-width="3" fill="none" stroke-linecap="round" />
+
+    <ellipse cx="163" cy="112" rx="3" ry="2" fill="#FF6B9D" />
+
+    <ellipse cx="110" cy="100" rx="10" ry="6" fill="#FF9ECE" opacity="0.6" />
+    <ellipse cx="145" cy="95" rx="8" ry="5" fill="#FF9ECE" opacity="0.5" />
+</svg>
